@@ -25,6 +25,7 @@ A curated list of open-source tools, standards, and platforms for observing, tra
 - [Arize Phoenix](https://github.com/Arize-ai/phoenix) — Open-source AI observability and evaluation platform for tracing, benchmarking, datasets, and prompt experimentation.
 - [LangSmith](https://github.com/langchain-ai/langsmith-sdk) — Platform (with SDK) to debug, evaluate, and monitor LLM applications and agents, with native LangChain integration.
 - [Helicone](https://github.com/Helicone/helicone) — Open-source LLM observability platform and AI gateway to monitor, evaluate, and route requests across many models.
+- [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi) — Compare n8n mission manifests and inspect the observations for each measured step.
 - [Opik (Comet)](https://github.com/comet-ml/opik) — Open-source platform for tracing, evaluating, and optimizing LLM and agentic applications from prototype to production.
 - [LangWatch](https://github.com/langwatch/langwatch) — OpenTelemetry-based platform for testing, simulating, evaluating, and monitoring AI agents before and after deployment.
 - [Laminar (lmnr)](https://github.com/lmnr-ai/lmnr) — Open-source observability platform purpose-built for AI agents, providing tracing, monitoring, and evaluation.
